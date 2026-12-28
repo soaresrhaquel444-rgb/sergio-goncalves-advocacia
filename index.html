@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sergio Gonçalves | Advocacia Criminal em Recife/PE</title>
+<meta name="description" content="Sergio Gonçalves, advogado criminalista em Recife e todo o Pernambuco. Defesa técnica, ética e estratégica. Tribunal do Júri, flagrantes, custódia e execução penal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{overflow-x:clip;max-width:100%}
+body{font-family:'Manrope',system-ui,sans-serif;color:#20242e;background:#f8f4ec;line-height:1.6}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}
+:root{--dark:#0a0f1e;--dark2:#111a33;--gold:#c9a227;--gold2:#e6c96a;--cream:#f8f4ec;--green:#22c55e}
+header{position:absolute;top:0;left:0;right:0;z-index:50;color:#fff}
+.nav{max-width:1180px;margin:auto;padding:16px 20px;display:flex;align-items:center;gap:12px;min-width:0}
+.brand{min-width:0;flex:1}.brand b{font-family:'Fraunces',serif;display:block;font-size:17px;white-space:nowrap}
+.brand small{display:block;font-size:10px;color:var(--gold2);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.menu{display:flex;gap:24px;font-size:14px;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#052e12;font-weight:800;padding:13px 24px;border-radius:999px;white-space:nowrap;font-size:14.5px}
+.nav .btn{padding:10px 16px;font-size:13px}
+.hero{background:radial-gradient(ellipse 90% 62% at 50% 34%,#1a2748 0%,var(--dark) 76%);color:#fff;min-height:82svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:112px 20px 76px}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);font-weight:700;margin-bottom:20px}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(36px,9vw,64px);line-height:1.1;font-weight:600;max-width:820px;margin:0 auto 30px;text-wrap:balance}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+.chip{border:1px solid rgba(230,201,106,.55);color:#f2e3ae;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700}
+.curve{display:block;width:100%;height:56px;margin-bottom:-1px}
+section{padding:72px 20px}.wrap{max-width:1180px;margin:auto;min-width:0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 44px}
+.sec-head .eyebrow{color:#9a7b14;margin-bottom:12px}
+.sec-head h2,.left-head h2{font-family:'Fraunces',serif;font-size:clamp(30px,6vw,44px);line-height:1.15;color:var(--dark)}
+.sec-head h2 em,.left-head h2 em{color:#9a7b14;font-style:normal}
+.lead{color:#5a6070;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid #eadfc4;border-radius:18px;padding:26px;min-width:0}
+.card .num{font-family:'Fraunces',serif;color:var(--gold);font-size:22px;font-weight:700}
+.card h3{font-family:'Fraunces',serif;font-size:21px;color:var(--dark);margin:8px 0 10px;line-height:1.25}
+.card p{color:#5a6070;font-size:15px}.card ul{margin:14px 0 18px 18px;color:#3c4252;font-size:14.5px}
+.card a{color:#15803d;font-weight:800;font-size:14px}
+.dark{background:var(--dark);color:#fff}.dark .sec-head h2{color:#fff}.dark .lead{color:#c6cddd}
+.sit{background:var(--dark2);border:1px solid rgba(230,201,106,.35);border-radius:18px;padding:26px;min-width:0}
+.sit h3{font-family:'Fraunces',serif;font-size:21px;margin-bottom:10px}.sit p{color:#c6cddd;font-size:15px;margin-bottom:18px}
+.about{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:44px;align-items:center}
+.photo-frame{border:3px solid var(--gold);border-radius:20px;overflow:hidden;background:#fff}
+.photo-frame img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.caption{padding:14px 18px}.caption b{display:block;color:var(--dark);font-family:'Fraunces',serif}
+.caption span{color:#8a7a3a;font-size:13px;font-weight:700}
+.left-head .eyebrow{color:#9a7b14;margin-bottom:12px}
+.about p{color:#454b5c;margin-top:16px;text-align:justify}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step{background:#fff;border-radius:18px;padding:26px;border:1px solid #eadfc4;min-width:0}
+.step b{color:#9a7b14;text-transform:uppercase;font-size:12px;letter-spacing:.14em}
+.step h3{font-family:'Fraunces',serif;color:var(--dark);margin:8px 0}.step p{color:#5a6070;font-size:15px}
+details{background:#fff;border:1px solid #eadfc4;border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800;color:var(--dark)}details p{color:#5a6070;margin-top:10px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ig-card{background:#fff;border:1px solid #eadfc4;border-radius:16px;overflow:hidden;min-width:0}
+.ig-card img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.ig-card div{padding:14px}.ig-card b{display:block;color:var(--dark);font-size:14.5px;line-height:1.4}
+.ig-card span{color:#8a91a0;font-size:12.5px;display:block;overflow-wrap:anywhere;word-break:break-word;margin-top:6px}
+.ig-btn{display:inline-flex;margin-top:20px;background:var(--dark);color:var(--gold2);font-weight:800;padding:12px 22px;border-radius:999px}
+.contact{text-align:center}.contact .btn{margin-top:24px}
+footer{background:var(--dark);color:#c6cddd;padding:48px 20px 90px}
+.foot{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;min-width:0}
+footer h4{color:#fff;font-family:'Fraunces',serif;margin-bottom:12px}footer li{list-style:none;margin-bottom:8px;font-size:14.5px}
+.float{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--green);color:#052e12;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(max-width:820px){.menu{display:none}.grid,.steps{grid-template-columns:minmax(0,1fr)}.about{grid-template-columns:minmax(0,1fr)}.foot{grid-template-columns:minmax(0,1fr)}.ig-grid{gap:8px}.ig-card div{padding:10px}.ig-card b{font-size:12.5px}}
+</style></head><body>
+<header><div class="nav"><div class="brand"><b>Sergio Gonçalves</b><small>OAB/PE 43.229</small></div>
+<nav class="menu"><a href="#inicio">Início</a><a href="#atuacao">Atuação</a><a href="#sobre">Sobre mim</a><a href="#instagram">Instagram</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="https://wa.me/5581995150277">WhatsApp</a></div></header>
+
+<section class="hero" id="inicio" style="padding-top:112px">
+<div class="eyebrow">Advocacia Criminal | Recife — PE</div>
+<h1>Defesa técnica, ética <em>e estratégica</em></h1>
+<a class="btn" href="https://wa.me/5581995150277">Falar pelo WhatsApp</a>
+<div class="chips"><span class="chip">Tribunal do Júri</span><span class="chip">Prisão e custódia</span><span class="chip">Habeas corpus</span><span class="chip">Execução penal</span></div>
+</section>
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:#f8f4ec"><path d="M0,0 L1440,0 L1440,8 Q720,72 0,8 Z" fill="#0a0f1e"/></svg>
+
+<section id="atuacao"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Serviços jurídicos</div><h2>Atuação na área <em>criminal</em></h2>
+<p class="lead">Defesa técnica em todas as fases, da investigação à execução da pena, em Recife e em todo o Pernambuco.</p></div>
+<div class="grid">
+<article class="card"><div class="num">01.</div><h3>Tribunal do Júri</h3><p>Defesa no plenário com estudo dos autos, estratégia e clareza para os jurados.</p><ul><li>Preparação da prova</li><li>Assistência de acusação</li><li>Defesa em plenário</li></ul><a href="https://wa.me/5581995150277">Consultar sobre este serviço →</a></article>
+<article class="card"><div class="num">02.</div><h3>Prisão, flagrante e custódia</h3><p>Acompanhamento desde a prisão para proteger direitos desde o primeiro momento.</p><ul><li>Audiência de custódia</li><li>Pedidos de liberdade</li><li>Relaxamento e revogação de prisão</li></ul><a href="https://wa.me/5581995150277">Consultar sobre este serviço →</a></article>
+<article class="card"><div class="num">03.</div><h3>Habeas corpus</h3><p>Pedido de habeas corpus quando há prisão ou ameaça ao direito de ir e vir.</p><ul><li>Habeas corpus preventivo</li><li>Habeas corpus liberatório</li><li>Acompanhamento do pedido</li></ul><a href="https://wa.me/5581995150277">Consultar sobre este serviço →</a></article>
+<article class="card"><div class="num">04.</div><h3>Inquérito e delegacia</h3><p>Orientação e defesa durante a investigação, antes mesmo de virar processo.</p><ul><li>Acompanhamento em depoimentos</li><li>Análise do inquérito</li><li>Defesa das garantias</li></ul><a href="https://wa.me/5581995150277">Consultar sobre este serviço →</a></article>
+<article class="card"><div class="num">05.</div><h3>Execução penal</h3><p>Atuação na execução da pena, com análise dos direitos de quem cumpre pena.</p><ul><li>Progressão de regime</li><li>Benefícios da execução</li><li>Revisão criminal</li></ul><a href="https://wa.me/5581995150277">Consultar sobre este serviço →</a></article>
+<article class="card"><div class="num">06.</div><h3>Defesa de direitos e garantias</h3><p>Transformar as garantias constitucionais em proteção real para cada família.</p><ul><li>Direitos fundamentais</li><li>Orientação clara e sigilosa</li><li>Atendimento em todo o Pernambuco</li></ul><a href="https://wa.me/5581995150277">Consultar sobre este serviço →</a></article>
+</div></div></section>
+
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:#0a0f1e"><path d="M0,0 L1440,0 L1440,8 Q720,72 0,8 Z" fill="#f8f4ec"/></svg>
+<section class="dark" style="padding-top:20px"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Orientação jurídica</div><h2>Reconhece alguma <em style="color:#e6c96a;font-style:normal">dessas situações?</em></h2>
+<p class="lead">Chame no WhatsApp e conte o seu caso, com sigilo e atendimento individual.</p></div>
+<div class="grid">
+<div class="sit"><h3>Meu caso vai a Júri.</h3><p>O resultado se constrói antes do plenário, com estudo e estratégia.</p><a class="btn" href="https://wa.me/5581995150277">Conversar no WhatsApp</a></div>
+<div class="sit"><h3>Um familiar foi preso.</h3><p>Nas primeiras horas, cada decisão conta. Chame no WhatsApp e conte o caso.</p><a class="btn" href="https://wa.me/5581995150277">Conversar no WhatsApp</a></div>
+<div class="sit"><h3>Recebi uma intimação da delegacia.</h3><p>Antes de depor, entenda seus direitos e prepare sua defesa com orientação técnica.</p><a class="btn" href="https://wa.me/5581995150277">Conversar no WhatsApp</a></div>
+</div></div></section>
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:#f8f4ec"><path d="M0,0 L1440,0 L1440,8 Q720,72 0,8 Z" fill="#0a0f1e"/></svg>
+
+<section id="sobre"><div class="wrap"><div class="about">
+<div class="photo-frame"><img src="sergio-foto-3x4.jpg" alt="Sergio Gonçalves, advogado criminalista">
+<div class="caption"><b>Sergio Gonçalves · OAB/PE 43.229</b><span>Recife — PE</span></div></div>
+<div><div class="left-head"><div class="eyebrow">Sobre mim · OAB/PE 43.229</div>
+<h2>Seu direito merece <em>defesa firme</em></h2></div>
+<p>Advogado criminalista em Recife, Sergio Gonçalves atua no Tribunal do Júri, em flagrantes, custódia e execução penal, com atendimento online para todo o Brasil.</p>
+<p>É advogado do SINTRO PE, o Sindicato dos Rodoviários de Pernambuco, e atua ao lado de famílias em casos de repercussão, com orientação clara, sigilo e acompanhamento responsável.</p>
+<p style="margin-top:24px"><a class="btn" href="https://wa.me/5581995150277">Falar pelo WhatsApp</a></p>
+</div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Como funciona</div><h2>Como funciona <em>o atendimento</em></h2>
+<p class="lead">Simples e direto, do primeiro contato à defesa do seu caso.</p></div>
+<div class="steps">
+<div class="step"><b>Passo 1</b><h3>Chame no WhatsApp</h3><p>Conte o caso com sigilo. Em urgência, como prisão ou flagrante, chame na hora.</p></div>
+<div class="step"><b>Passo 2</b><h3>Análise do caso</h3><p>O Dr. Sergio analisa documentos e fatos e explica os caminhos possíveis, sem promessa de resultado.</p></div>
+<div class="step"><b>Passo 3</b><h3>Defesa e acompanhamento</h3><p>Defesa técnica em cada fase, com você informado sobre os próximos passos.</p></div>
+</div></div></section>
+
+<section id="instagram" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Instagram</div><h2>Acompanhe no <em>Instagram</em></h2>
+<p class="lead">Orientações do Dr. Sergio sobre defesa criminal e garantias constitucionais. Toque em um post para ver.</p></div>
+<div class="ig-grid">
+<a class="ig-card" href="https://www.instagram.com/reel/DhgJ0CyPC6Q/" target="_blank" rel="noopener"><img src="ig-1.jpg" alt="Caso Maria Clara na TV Guararapes"><div><b>Caso Maria Clara: apoio à família na busca por justiça</b><span>@sergio_goncalves_criminalista · 28/12/2026</span></div></a>
+<a class="ig-card" href="https://www.instagram.com/reel/Dha-xfcsD0d/" target="_blank" rel="noopener"><img src="ig-2.jpg" alt="Caso Maria Luiza na TV Guararapes"><div><b>Caso Maria Luiza (Malu): entrevista à TV Guararapes</b><span>@sergio_goncalves_criminalista · 26/12/2026</span></div></a>
+<a class="ig-card" href="https://www.instagram.com/p/Dg5qp0mCRpi/" target="_blank" rel="noopener"><img src="ig-3.jpg" alt="Post sobre Tribunal do Júri"><div><b>O que realmente decide um Tribunal do Júri?</b><span>@sergio_goncalves_criminalista · 13/12/2026</span></div></a>
+</div>
+<div style="text-align:center"><a class="ig-btn" href="https://www.instagram.com/sergio_goncalves_criminalista/" target="_blank" rel="noopener">Seguir no Instagram</a></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Perguntas frequentes</div><h2>Dúvidas <em>comuns</em></h2></div>
+<details><summary>Meu caso vai a Tribunal do Júri. Como se preparar?</summary><p>A defesa se constrói antes do plenário: estudo dos autos, estratégia definida e prova bem apresentada aos jurados.</p></details>
+<details><summary>Um familiar foi preso. O que fazer primeiro?</summary><p>Chame um advogado criminalista o quanto antes e evite depoimentos sem orientação. As primeiras horas e a audiência de custódia são decisivas.</p></details>
+<details><summary>Recebi intimação da delegacia. Preciso de advogado?</summary><p>É recomendável. Antes de depor, você tem direito a orientação e a não produzir prova contra si mesmo.</p></details>
+<details><summary>O atendimento é só em Recife?</summary><p>Não. O atendimento é em Recife e online para todo o Brasil, direto pelo WhatsApp.</p></details>
+</div></section>
+
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:#0a0f1e"><path d="M0,0 L1440,0 L1440,8 Q720,72 0,8 Z" fill="#f8f4ec"/></svg>
+<section class="dark contact" id="contato" style="padding-top:24px"><div class="wrap">
+<div class="eyebrow">Localização e contato</div>
+<h2 style="font-family:'Fraunces',serif;font-size:clamp(30px,6vw,44px);line-height:1.15">Atendimento em Recife e <em style="color:#e6c96a;font-style:normal">online para todo o Brasil</em></h2>
+<p class="lead" style="color:#c6cddd">Chame no WhatsApp e conte o seu caso. O primeiro passo é a conversa.</p>
+<a class="btn" href="https://wa.me/5581995150277">Chamar no WhatsApp · (81) 99515-0277</a>
+</div></section>
+
+<footer><div class="foot">
+<div><h4>Sergio Gonçalves</h4><ul><li>Advocacia Criminal</li><li>OAB/PE 43.229</li><li>Recife — PE</li></ul></div>
+<div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#atuacao">Atuação</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#instagram">Instagram</a></li><li><a href="#contato">Contato</a></li></ul></div>
+<div><h4>Contato</h4><ul><li><a href="https://wa.me/5581995150277">WhatsApp (81) 99515-0277</a></li><li><a href="https://www.instagram.com/sergio_goncalves_criminalista/">@sergio_goncalves_criminalista</a></li></ul></div>
+</div></footer>
+<a class="float" href="https://wa.me/5581995150277" aria-label="WhatsApp">✆</a>
+</body></html>
